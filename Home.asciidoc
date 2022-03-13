@@ -1,0 +1,23 @@
+This document is formatted using AsciiDoc. One of the main reasons of using AsciiDoc over other Markup languages is its ability to embed code from external sources. This special features makes maintaining a technical document easy.
+
+== Scenario: I can't remember what is this function?
+For example, you defined a `dummy_function` but can't remember what it was, or you often type `+ll+` but want to find out more about this alias.
+
+You can try `+type+`
+`
+.Getting details of a function
+[source,bash]
+----
+dean:~ 
+$> type -a dummy_function
+dummy_function is a function
+dummy_function () 
+{ 
+    cat <<EOD
+alpha beta
+charlie delta
+echo foxtrot
+EOD
+
+}
+---
